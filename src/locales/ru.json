@@ -1,0 +1,73 @@
+{
+  "Header": {
+    "home": "Главная страница",
+    "onlinePayment": "Онлайн-оплата",
+    "toggleMenu": "Открыть/закрыть меню"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Выберите язык"
+  },
+  "ApkDownload": {
+    "downloadApk": "Скачать Alemtv.apk",
+    "download": "Скачать"
+  },
+  "ThemeSwicher": {
+    "toggleTheme": "Переключить тему"
+  },
+  "Footer": {
+    "sosialMedya": "Социальные сети",
+    "copyright": "Älem Tv. Все права защищены.",
+    "help": "Помощь"
+  },
+  "HomePage": {
+    "seeAllButton": "Смотреть все",
+    "tvChannelsModalTitle": "Телевизионные каналы"
+  },
+  "OnlinePaymentPage": {
+    "title": "Оплатите услуги онлайн без использования банковской карты",
+    "inputPlaceholder": "2100xxxxxx или dalem-xxxxxx",
+    "notFoundCardNumber": "Номер карты не найден!",
+    "sendNumber": "Отправить номер",
+    "send": "Отправить",
+    "sending": "Отправляется...",
+    "validationMessages": {
+      "message": "Числа должны быть 10-значными (начиная с 2100).",
+      "message2": "Номер должен начинаться с '2100' и состоять только из цифр.",
+      "message3": "Должен начинаться с 'dalem-'.",
+      "message4": "Неверный ввод"
+    }
+  },
+  "OnlinePaymentModal": {
+    "title": "Онлайн-оплата",
+    "no": "Нет",
+    "cardnumber": "Номер карты",
+    "packet": "Пакет",
+    "price": "Цена",
+    "end": "Дата окончания",
+    "periodPlaceholder": "Выберите срок",
+    "periodLabel": "Срок",
+    "periodOptions": {
+      "1": "1 месяц",
+      "3": "3 месяца",
+      "6": "6 месяцев"
+    },
+    "cardnamePlaceholder": "Выберите карту",
+    "cardnameLabel": "Банк",
+    "cardnameOptions": {
+      "1": "Банк Алтын Асыр",
+      "2": "Банк Сенегат",
+      "3": "Банк Рысгал"
+    },
+    "telnumberLabel": "Номер телефона",
+    "telnumberPlaceholder": "+993 XX XXXXXX",
+    "sendNumber": "Отправить платеж",
+    "send": "Отправить",
+    "sending": "Отправляется...",
+    "validationMessages": {
+      "message": "Выбор срока обязателен.",
+      "message2": "Выбор карты обязателен.",
+      "message3": "Номер телефона обязателен.",
+      "message4": "Номер телефона должен начинаться с +993 и содержать 11 цифр."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "Header": {
+    "home": "Ana Sayfa",
+    "onlinePayment": "Online Ödeme",
+    "toggleMenu": "Menüyü Aç/Kapat"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Dil Seç"
+  },
+  "ApkDownload": {
+    "downloadApk": "Alemtv.apk İndir",
+    "download": "İndir"
+  },
+  "ThemeSwicher": {
+    "toggleTheme": "Temayı Değiştir"
+  },
+  "Footer": {
+    "sosialMedya": "Sosyal Medya",
+    "copyright": "Älem Tv. Tüm hakları saklıdır.",
+    "help": "Yardım"
+  },
+  "HomePage": {
+    "seeAllButton": "Hepsini Göster",
+    "tvChannelsModalTitle": "Televizyon Kanallarımız"
+  },
+  "OnlinePaymentPage": {
+    "title": "Banka kartıyla ödeme yapmadan hizmetlere online ödeme yapın",
+    "inputPlaceholder": "2100xxxxxx veya dalem-xxxxxx",
+    "notFoundCardNumber": "Kart numarası bulunamadı!",
+    "sendNumber": "Numaranızı gönder",
+    "send": "Gönder",
+    "sending": "Gönderiliyor...",
+    "validationMessages": {
+      "message": "Rakamlar toplamda 10 haneli olmalı (2100 ile başlar).",
+      "message2": "Numara '2100' ile başlamalı ve sadece rakamlardan oluşmalı.",
+      "message3": "'dalem-' ile başlamalı.",
+      "message4": "Geçersiz giriş"
+    }
+  },
+  "OnlinePaymentModal": {
+    "title": "Online Ödeme",
+    "no": "Yok",
+    "cardnumber": "Kart Numarası",
+    "packet": "Paket",
+    "price": "Fiyat",
+    "end": "Bitis Tarihi",
+    "periodPlaceholder": "Süreyi seçin",
+    "periodLabel": "Süre",
+    "periodOptions": {
+      "1": "1 ay",
+      "3": "3 ay",
+      "6": "6 ay"
+    },
+    "cardnamePlaceholder": "Kartı seçin",
+    "cardnameLabel": "Banka",
+    "cardnameOptions": {
+      "1": "Altın Asır Bankası",
+      "2": "Senegat Bankası",
+      "3": "Rysgal Bankası"
+    },
+    "telnumberLabel": "Telefon Numarası",
+    "telnumberPlaceholder": "+993 XX XXXXXX",
+    "sendNumber": "Ödemeyi gönder",
+    "send": "Gönder",
+    "sending": "Gönderiliyor...",
+    "validationMessages": {
+      "message": "Süreyi seçmek zorunludur.",
+      "message2": "Kartı seçmek zorunludur.",
+      "message3": "Telefon numarası zorunludur.",
+      "message4": "Telefon numarası +993 ile başlamalı ve toplam 11 hane olmalıdır."
+    }
+  }
+}

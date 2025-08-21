@@ -1,0 +1,73 @@
+{
+  "Header": {
+    "home": "Baş sahypa",
+    "onlinePayment": "Online töleg",
+    "toggleMenu": "Menýu aç/ýap"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Dil Saýla"
+  },
+  "ApkDownload": {
+    "downloadApk": "Alemtv.apk ýüklemek",
+    "download": "Ýükläp almak"
+  },
+  "ThemeSwicher": {
+    "toggleTheme": "Reňk çalyşmak"
+  },
+  "Footer": {
+    "sosialMedya": "Sosial medýa",
+    "copyright": "Älem Tv. Ähli hukuklar goralan.",
+    "help": "Kömek"
+  },
+  "HomePage": {
+    "seeAllButton": "Ählisini görkez",
+    "tvChannelsModalTitle": "Teleýaýlymlarymyz"
+  },
+  "OnlinePaymentPage": {
+    "title": "Bank karty arkaly öýden çykmazdan hyzmatlara onlaýn töleg geçiriň",
+    "inputPlaceholder": "2100xxxxxx ýa-da dalem-xxxxxx",
+    "notFoundCardNumber": "Kart belgisi tapylmady!",
+    "sendNumber": "Belgini ugrat",
+    "send": "Iber",
+    "sending": "Iberilýär...",
+    "validationMessages": {
+      "message": "Sanlar jemi 10 san belgisi bolmaly (2100-den başlaýar).",
+      "message2": "San '2100' bilen başlamaly we diňe sanlardan ybarat bolmaly.",
+      "message3": "'dalem-' bilen başlamaly.",
+      "message4": "Nädogry giriş"
+    }
+  },
+  "OnlinePaymentModal": {
+    "title": "Onlaýn Töleg",
+    "no": "Ýok",
+    "cardnumber": "Kart belgisi",
+    "packet": "Bukjasy",
+    "price": "Bahasy",
+    "end": "Gutarýan taryhy",
+    "periodPlaceholder": "Möhleti saýlaň",
+    "periodLabel": "Bukja",
+    "periodOptions": {
+      "1": "1 aý",
+      "3": "3 aý",
+      "6": "6 aý"
+    },
+    "cardnamePlaceholder": "Karty saýlaň",
+    "cardnameLabel": "Bank",
+    "cardnameOptions": {
+      "1": "Altyn asyr banky",
+      "2": "Senegat banky",
+      "3": "Rysgal banky"
+    },
+    "telnumberLabel": "Telefon belgisi",
+    "telnumberPlaceholder": "+993 XX XXXXXX",
+    "sendNumber": "Tölegi ugrat",
+    "send": "Iber",
+    "sending": "Iberilýär...",
+    "validationMessages": {
+      "message": "Möhleti saýlamak möhüm.",
+      "message2": "Karty saýlamak möhüm.",
+      "message3": "Telefon belgisi möhüm.",
+      "message4": "Telefon belgisi +993-den başlap, jemi 11 san belgisi bolmaly."
+    }
+  }
+}

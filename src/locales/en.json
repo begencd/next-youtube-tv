@@ -1,0 +1,73 @@
+{
+  "Header": {
+    "home": "Home",
+    "onlinePayment": "Online Payment",
+    "toggleMenu": "Open/Close Menu"
+  },
+  "LanguageSwitcher": {
+    "selectLanguage": "Select Language"
+  },
+  "ApkDownload": {
+    "downloadApk": "Download Alemtv.apk",
+    "download": "Download"
+  },
+  "ThemeSwicher": {
+    "toggleTheme": "Toggle Theme"
+  },
+  "Footer": {
+    "sosialMedya": "Social Media",
+    "copyright": "Älem Tv. All rights reserved.",
+    "help": "Help"
+  },
+  "HomePage": {
+    "seeAllButton": "See All",
+    "tvChannelsModalTitle": "Our TV Channels"
+  },
+  "OnlinePaymentPage": {
+    "title": "Pay for services online without using a bank card",
+    "inputPlaceholder": "2100xxxxxx or dalem-xxxxxx",
+    "notFoundCardNumber": "Card number not found!",
+    "sendNumber": "Send Number",
+    "send": "Send",
+    "sending": "Sending...",
+    "validationMessages": {
+      "message": "The number must be 10 digits long (starting with 2100).",
+      "message2": "The number must start with '2100' and consist only of digits.",
+      "message3": "Must start with 'dalem-'.",
+      "message4": "Invalid input"
+    }
+  },
+  "OnlinePaymentModal": {
+    "title": "Online Payment",
+    "no": "No",
+    "cardnumber": "Card Number",
+    "packet": "Packet",
+    "price": "Price",
+    "end": "End Date",
+    "periodPlaceholder": "Select Period",
+    "periodLabel": "Period",
+    "periodOptions": {
+      "1": "1 month",
+      "3": "3 months",
+      "6": "6 months"
+    },
+    "cardnamePlaceholder": "Select Card",
+    "cardnameLabel": "Bank",
+    "cardnameOptions": {
+      "1": "Altyn Asyr Bank",
+      "2": "Senegat Bank",
+      "3": "Rysgal Bank"
+    },
+    "telnumberLabel": "Phone Number",
+    "telnumberPlaceholder": "+993 XX XXXXXX",
+    "sendNumber": "Send Payment",
+    "send": "Send",
+    "sending": "Sending...",
+    "validationMessages": {
+      "message": "Selecting a period is required.",
+      "message2": "Selecting a card is required.",
+      "message3": "Phone number is required.",
+      "message4": "Phone number must start with +993 and be 11 digits long."
+    }
+  }
+}
